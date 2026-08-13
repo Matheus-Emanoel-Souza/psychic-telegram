@@ -17,7 +17,3 @@ Estudante e desenvolvedor focado em **backend** e **estruturas de dados/algoritm
 ## 📌 Sobre este repositório
 
 Este repositório nasceu do exercício **"Introduction to GitHub"** do GitHub Skills, usado para praticar o fluxo básico de branch → commit → pull request.
-
----
-
-*README gerado a partir dos meus repositórios públicos no GitHub. Quer complementar com informações do LinkedIn? Manda o texto que eu incorporo aqui.*

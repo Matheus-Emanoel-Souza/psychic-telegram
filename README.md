@@ -1,37 +1,23 @@
-<div align="center">
+# Olá, eu sou o Matheus Emanoel 👋
 
-# 🎉 Congratulations Matheus-Emanoel-Souza! 🎉
+Estudante e desenvolvedor focado em **backend** e **estruturas de dados/algoritmos**, transitando entre C#/.NET, Java, C e Python conforme o problema pede.
 
-<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
+## 💻 O que eu faço
 
-### 🌟 You've successfully completed the exercise! 🌟
+- **APIs para o meio acadêmico**: já construí mais de uma Web API em C#/.NET voltada para estudantes — calcular médias finais, prever notas necessárias para aprovação e estimar previsão de formatura ([StudentScoreAPI](https://github.com/Matheus-Emanoel-Souza/StudentScoreAPI), [ClassSource](https://github.com/Matheus-Emanoel-Souza/ClassSource)).
+- **Algoritmos e estrutura de dados**: implementações do zero, como lista simplesmente encadeada para ordenar LEDs em Arduino ([Programacao_avancada](https://github.com/Matheus-Emanoel-Souza/Programacao_avancada)) e exercícios de Estrutura de Dados 2 em Java ([EduCalc](https://github.com/Matheus-Emanoel-Souza/EduCalc)).
+- **Compiladores**: projeto para construir um compilador próprio, definindo regras léxicas e sintáticas do zero com Yacc ([Compiladores](https://github.com/Matheus-Emanoel-Souza/Compiladores)).
+- **Automação e scripting**: coleta de dados via web scraping em Python, incluindo download e compactação de PDFs ([web-scraping-ans](https://github.com/Matheus-Emanoel-Souza/web-scraping-ans)).
+- **Aprendizado contínuo**: acompanhando trilhas de C# (Alura) e ASP.NET, registrando o progresso em repositórios próprios ([Jornada-Alura](https://github.com/Matheus-Emanoel-Souza/Jornada-Alura), [Jornada-ASP.NET](https://github.com/Matheus-Emanoel-Souza/Jornada-ASP.NET)).
 
-## 🚀 Share Your Success!
+## 🛠️ Stack
 
-**Show off your new skills and inspire others!**
+`C#` `.NET` `Java` `C` `Python` `Yacc`
 
-<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FMatheus-Emanoel-Souza%2Fpsychic-telegram%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
-</a>
-<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FMatheus-Emanoel-Souza%2Fpsychic-telegram%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
-</a>
-<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FMatheus-Emanoel-Souza%2Fpsychic-telegram%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
-</a>
+## 📌 Sobre este repositório
 
-### 🎯 What's Next?
-
-**Keep the momentum going!**
-
-[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/Matheus-Emanoel-Souza/psychic-telegram/issues/1)
-[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://learn.github.com/skills))
-
-*There's no better way to learn than building things!* 🚀
-
-</div>
+Este repositório nasceu do exercício **"Introduction to GitHub"** do GitHub Skills, usado para praticar o fluxo básico de branch → commit → pull request.
 
 ---
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+*README gerado a partir dos meus repositórios públicos no GitHub. Quer complementar com informações do LinkedIn? Manda o texto que eu incorporo aqui.*
